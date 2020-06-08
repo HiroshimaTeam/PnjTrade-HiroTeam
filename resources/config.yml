@@ -1,0 +1,35 @@
+---
+#PnjTrade plugin by HiroTeam | Plugin de PnjTrade par la HiroTeam
+#██╗░░██╗██╗██████╗░░█████╗░████████╗███████╗░█████╗░███╗░░░███╗
+#██║░░██║██║██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗████╗░████║
+#███████║██║██████╔╝██║░░██║░░░██║░░░█████╗░░███████║██╔████╔██║
+#██╔══██║██║██╔══██╗██║░░██║░░░██║░░░██╔══╝░░██╔══██║██║╚██╔╝██║
+#██║░░██║██║██║░░██║╚█████╔╝░░░██║░░░███████╗██║░░██║██║░╚═╝░██║
+#╚═╝░░╚═╝╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝
+#description:
+#ENG: Plugin which allows exchanges with a PNJ
+#FRA: Plugin qui permet de réaliser des échanges avec un pnj
+title: "PnjTrade by §4Hiro§bTeam"
+itemlisttext: "choose the exchange you want"
+noitem: "§cYou have not item !"
+numberofitem: "Number"
+succestrade: "§aYou have succes exchanged"
+
+add: #You can add as many exchanges as you want | Vous pouvez ajouter autant d'echanges que vous voulez
+  diamond: #Here you can put the name you want to organize your config. Please do not use the same name twice | Vous pouvez mettre le nom que vous souhaitez pour vous organiser. Merci de ne pas mettre 2x le meme nom
+    playergive: ["264","0", "3"] #["ID","META", "AMOUNT"]Item that the player will give | Item que va donner le joueur
+    pnjgive: ["57","0", "1"] #["ID","META"]Item that will be exchanged by the PNJ | Item que va echanger le pnj
+    button: "3 Diamond VS 1 Diamond Block" #Button text | Texte du bouton
+    openuitext: "exchanges 3 Diamond VS 1 Diamond Block" #Text on the next UI after choosing its exchange | Text sur le prochain UI apres avoir choisi son echange
+  ingot:
+    playergive: ["265","0", "1"]
+    pnjgive: ["264","0", "1"]
+    button: "1 Iron VS 1 diamond"
+    openuitext: "exchanges 1 Iron Vs 1 diamond"
+  sword0:
+    playergive: ["267","0", "1"]
+    pnjgive: ["276","0", "1"]
+    button: "1 Iron sword VS 1 Diamond Sword"
+    openuitext: "exchanges 1 Iron sword VS 1 Diamond Sword"
+
+...

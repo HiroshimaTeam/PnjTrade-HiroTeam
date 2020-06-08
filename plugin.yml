@@ -1,0 +1,10 @@
+name: PnjTrade
+author: HiroTeam
+version: 1.0.0
+api: 3.0.0
+main: HiroTeam\pnjtrade\PNJTrade
+depend: [FormAPI]
+commands:
+  pnjtrade:
+    description: use pnj trade command
+    usage: /pnjtrade
